@@ -1,0 +1,55 @@
+{
+  "collected_at": "2026-12-05T07:53:15+00:00",
+  "ping_ok": true,
+  "server_status": {
+    "available": true,
+    "version": "9.0.8",
+    "uptime_s": 84.0,
+    "connections": {
+      "current": 3,
+      "available": 209712,
+      "totalCreated": 6
+    },
+    "opcounters": {
+      "insert": 500,
+      "query": 880,
+      "update": 0,
+      "delete": 1,
+      "getmore": 0,
+      "command": 17,
+      "aggregate": 2
+    },
+    "mem_mb": {
+      "resident": 137,
+      "virtual": 425685
+    }
+  },
+  "documents": 500,
+  "query": {
+    "source": "lab14",
+    "group_id": 25
+  },
+  "explain_before_index": {
+    "stages": [
+      "COLLSCAN"
+    ],
+    "nReturned": 1,
+    "totalDocsExamined": 500,
+    "totalKeysExamined": 0,
+    "executionTimeMillis": 0
+  },
+  "explain_after_index": {
+    "stages": [
+      "FETCH",
+      "IXSCAN"
+    ],
+    "nReturned": 1,
+    "totalDocsExamined": 1,
+    "totalKeysExamined": 1,
+    "executionTimeMillis": 0
+  },
+  "indexes": [
+    "_id_",
+    "source_1_group_id_1"
+  ]
+}
