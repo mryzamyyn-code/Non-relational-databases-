@@ -1,0 +1,2 @@
+pymongo>=4.6,<4.11
+matplotlib>=3.7,<3.10
